@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "965097885844",
+    "project_id": "kacto-5cc88",
+    "storage_bucket": "kacto-5cc88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965097885844:android:0af2a168a6cf9d7230a481",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9bn7WDimLtO3NWPiSznLz9qsM6jwZORY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965097885844:android:5a61cd8d9771c13530a481",
+        "android_client_info": {
+          "package_name": "com.magnum.magnum_posts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9bn7WDimLtO3NWPiSznLz9qsM6jwZORY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
